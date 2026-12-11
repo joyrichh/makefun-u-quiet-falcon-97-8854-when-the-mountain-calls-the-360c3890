@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=731229", "region": 3, "leg": "outbound", "quest": "relic" },
+  { "name": "2-encounter.jpg", "query": "?shot=encounter&seed=731209", "region": 5, "leg": "outbound", "quest": "beast" },
+  { "name": "3-return.jpg", "query": "?shot=return&seed=731229", "region": 3, "leg": "return", "quest": "relic" },
+  { "name": "4-end.jpg", "query": "?shot=end&seed=731200", "region": 1, "leg": "return", "quest": "curse" }
+]

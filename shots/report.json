@@ -1,0 +1,106 @@
+{
+  "browser": "/home/hatch/.cache/ms-playwright/chromium-1248/chrome-linux64/chrome",
+  "viewed": true,
+  "width": 1280,
+  "height": 480,
+  "errors": [],
+  "externalRequests": [],
+  "shots": [
+    {
+      "name": "1-cover.jpg",
+      "seed": "731229",
+      "quest": "relic",
+      "region": 3,
+      "turns": 122,
+      "outcome": null,
+      "layout": {
+        "minimumFont": 13,
+        "intentFont": 13,
+        "intentHeadline": "f! Slate flanker 6HP LUNGES / SPACE HOLD TAKE 1",
+        "intentWidth": 367.85302734375,
+        "forecastFonts": [
+          14,
+          14,
+          14
+        ],
+        "maximumRight": 1254.27978515625,
+        "overflows": [],
+        "retainedMap": true,
+        "gearSpent": null,
+        "deaths": null
+      }
+    },
+    {
+      "name": "2-encounter.jpg",
+      "seed": "731209",
+      "quest": "beast",
+      "region": 5,
+      "turns": 213,
+      "outcome": null,
+      "layout": {
+        "minimumFont": 13,
+        "intentFont": 13,
+        "intentHeadline": "R* Shale brute 2HP WINDS UP / SPACE HOLD TAKE 5",
+        "intentWidth": 367.85302734375,
+        "forecastFonts": [
+          14,
+          14,
+          14
+        ],
+        "maximumRight": 1254.27978515625,
+        "overflows": [],
+        "retainedMap": true,
+        "gearSpent": null,
+        "deaths": null
+      }
+    },
+    {
+      "name": "3-return.jpg",
+      "seed": "731229",
+      "quest": "relic",
+      "region": 3,
+      "turns": 741,
+      "outcome": null,
+      "layout": {
+        "minimumFont": 13,
+        "intentFont": 13,
+        "intentHeadline": "s~ Ash sapper 7HP FLANKS / SPACE HOLD TAKE 0",
+        "intentWidth": 344.373046875,
+        "forecastFonts": [
+          14,
+          14,
+          14
+        ],
+        "maximumRight": 1254.27978515625,
+        "overflows": [],
+        "retainedMap": true,
+        "gearSpent": null,
+        "deaths": null
+      }
+    },
+    {
+      "name": "4-end.jpg",
+      "seed": "731200",
+      "quest": "curse",
+      "region": 1,
+      "turns": 649,
+      "outcome": "victory",
+      "layout": {
+        "minimumFont": 13,
+        "intentFont": 13,
+        "intentHeadline": "NO HOSTILE INTENT / STATIONARY TURNS COST HEALTH",
+        "intentWidth": 375.6796875,
+        "forecastFonts": [
+          14,
+          14,
+          14
+        ],
+        "maximumRight": 1254.27978515625,
+        "overflows": [],
+        "retainedMap": true,
+        "gearSpent": "GEAR SPENT 4 rope / 2 pitons / 47 oil",
+        "deaths": "DEATHS 0 \u2014 flawless; death ends a run."
+      }
+    }
+  ]
+}

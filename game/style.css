@@ -1,0 +1,7 @@
+:root { color-scheme: dark; background: #101f22; color: #eee8d8; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { display: grid; place-items: center; }
+main { width: min(100vw, 1280px); aspect-ratio: 8 / 3; }
+canvas { display: block; width: 100%; height: 100%; outline: none; }
+#instructions, #status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

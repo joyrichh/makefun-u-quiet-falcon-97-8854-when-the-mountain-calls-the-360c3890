@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152d30">
+  <meta name="description" content="Nine seeded regions. One true clue. Three stances. The way home is not the way you came.">
+  <title>1. Nine seeded regions; 2. Three quests, one true clue; 3. Telegraphed intents; 4. Three stances; 5. Gear-gated dangers; 6. A pass that changes on the way back — When the Mountain Calls</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23152d30'/%3E%3Ctext x='8' y='35' font-size='36' fill='%23ebbd68'%3E@%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main aria-label="When the Mountain Calls, a keyboard ASCII roguelike">
+    <canvas id="game" width="1280" height="480" tabindex="0" aria-describedby="instructions">Your adventurer is @. Cross nine regions, answer the call, then return home.</canvas>
+    <p id="instructions">Arrow keys or WASD move. 1 or H selects Hold; 2 or F selects Flurry; 3 or X selects Withdraw. Space resolves one turn. E gathers or interacts. T toggles the torch. P stashes pitons. R restarts the seed. N starts the next seed. Choosing a stance takes no turn; movement or Space commits it.</p>
+    <output id="status" aria-live="polite"></output>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
